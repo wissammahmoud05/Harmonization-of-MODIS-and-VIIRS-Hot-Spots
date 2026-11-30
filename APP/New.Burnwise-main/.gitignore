@@ -1,0 +1,9 @@
+node_modules/
+.angular/
+dist/
+.vercel/
+
+ready-to-run
+node_modules
+dist
+.angular
