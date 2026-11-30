@@ -20,6 +20,5 @@ Just push to GitHub and import the repo in Vercel (Framework preset: Angular or 
 - Required columns: `lat_cell, lon_cell, year, month`. Optional: `modis_count, viirs_count, harmonized_count, median_count, anomaly, is_partial_year`.
 - To use a real API later, change only `src/app/core/data/data.service.ts`.
 
-## Run without npm (pre-built)
-Double-click `START.bat` (needs Python). It serves the pre-built site in `ready-to-run/` at http://localhost:4200.
-After you change the code, run `npm install` then `npm run build` and copy `dist/burnwise-step6-map/browser/*` into `ready-to-run/`.
+## Deploy notes
+Node 22.x is pinned in `package.json` (`engines`) and `.nvmrc` because Angular 21 needs Node 20.19+ / 22.12+.
